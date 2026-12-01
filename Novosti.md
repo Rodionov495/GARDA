@@ -3,6 +3,17 @@ title: Новости
 order: 2
 ---
 
+24\.11.2026
+
+Опубликованы новые инструкции: [«Задания на отверстия»](./BIM-instrykcii/revit/otverstiya.md), \
+ВИС: [«Расставить отверстия»](./BIM-instrykcii/plaginy/garda_vis/otverstiya/untitled.md), [«Объеденить отверстия»](./BIM-instrykcii/plaginy/garda_vis/otverstiya/untitled-2.md), [«Согласовать отверстия ВИС»](./BIM-instrykcii/plaginy/garda_vis/otverstiya/untitled-3.md), [«Проверка отверстий»](./BIM-instrykcii/plaginy/garda_vis/otverstiya/untitled-4.md)\
+АР: [«Согласовать отверстия АР»](./BIM-instrykcii/plaginy/garda_ar/otverstiya/untitled.md), [«Объединение отверстий»](./BIM-instrykcii/plaginy/garda_ar/otverstiya/obedinenie-otverstiy.md), [«Перенести отверстия АР»](./BIM-instrykcii/plaginy/garda_ar/otverstiya/untitled-2.md), [«Проверка отверстий»](./BIM-instrykcii/plaginy/garda_ar/otverstiya/proverka-otverstiy.md)\
+КР: [«Согласовать отверстия КР»](./BIM-instrykcii/plaginy/garda_kr/otverstiya/untitled.md), [«Объединение отверстий»](./BIM-instrykcii/plaginy/garda_kr/otverstiya/obedenit-otverstiya.md), [«Перенести отверстия КР»](./BIM-instrykcii/plaginy/garda_kr/otverstiya/untitled-2.md), [«Проверка отверстий»](./BIM-instrykcii/plaginy/garda_kr/otverstiya/proverka-otverstiy/_index.md).
+
+Плагины позволяют работать с моделью HUB для выдачи заданий и моделями АР и КР для вырезания отверстий из стен и перекрытий.
+
+
+
 20\.11.2026
 
 Опубликованы новые инструкции [«Воздуховоды и изоляция»](https://gramax.avilex.ru/Knowledge_Base/BIM-instrykcii/plaginy/garda_vis/ovik-vk/moskva/vozdukhovody-i-izolyaciya-6), [«Трубы и изоляция»](https://gramax.avilex.ru/Knowledge_Base/BIM-instrykcii/plaginy/garda_vis/ovik-vk/moskva/vozdukhovody-i-izolyaciya-2), [«Заполнение параметров»](https://gramax.avilex.ru/Knowledge_Base/BIM-instrykcii/plaginy/garda_vis/ovik-vk/moskva/zapolnenie-parametrov).
