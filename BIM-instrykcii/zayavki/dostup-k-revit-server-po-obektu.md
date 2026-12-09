@@ -15,7 +15,7 @@ properties:
 
 В письме необходимо указать:
 
-- Наименование объекта и Revit Server, к которому требуется доступ.
+- <comment id="igc9B">Наименование объекта и Revit Server, к которому требуется доступ.</comment>
 - Список сотрудников, которым необходимо предоставить доступ.
 
 ### Пример заявки
@@ -50,7 +50,7 @@ properties:
 
    ![](./dostup-k-revit-server-po-obektu-4.webp){width=870px height=786px scale=531px}
 6. Скачайте файл `RSN.ini`, нажав соответствующую кнопку.
-7. Поместите скачанный файл в директорию:
+7. <comment id="r0bb9">Поместите скачанный файл в директорию</comment>:
 
    ```
    C:\ProgramData\Autodesk\Revit Server\Config
