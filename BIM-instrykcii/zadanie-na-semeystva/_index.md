@@ -1,9 +1,9 @@
 ---
-title: Постановка задач Московскому BIM отделу
-order: 1
+title: Постановка задач BIM отделу
+order: 2
 aliases:
   - { path: zadanie-na-semeystva, moved: "2026-08-24T13:07:23Z" }
-  - { path: BIM-instrykcii/zadanie-na-semeystva, moved: "2026-11-16T07:54:35Z" }
+  - { path: BIM-instrykcii/postanovka-zadach-bim/zadanie-na-semeystva, moved: "2026-12-09T07:54:53Z" }
 properties:
   - id: CDhLD
     value:
@@ -21,7 +21,7 @@ properties:
 2\. В поле «Очередь» выберите «ТИМ» или «ТИМ МСК».
 
 <note type="tip">
-  Если очередь отсутствует, тогда в поиске впишите `ТИМ МСК` и выберите ее.
+  Если очередь отсутствует, тогда в поиске впишите `ТИМ` и выберите ее.
 </note>
 
 ![](./_index-3.jpeg){width=1296px height=744px scale=539px}
