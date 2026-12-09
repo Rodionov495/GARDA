@@ -75,12 +75,10 @@ order: 1
 
 ## 3\. Revit server
 
-### 3\.1 Как подключить
-
-<comment id="xSj68">Напишите на почту office@avilex.ru с текстом:</comment>
+### 3\.1 Как получить доступ к Revit Server
 
 <note type="info">
-  «Добрый день. Прошу предоставить доступ к Revit Sever для работы над <comment id="LnEMl">\[Имя объекта\]</comment>.»
+  [Подробная инструкция](./../BIM-instrykcii/zayavki/dostup-k-revit-server-po-obektu.md)
 </note>
 
 ### 3\.2 Акселератор Revit
