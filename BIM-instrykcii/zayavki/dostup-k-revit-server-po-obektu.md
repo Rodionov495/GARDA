@@ -49,11 +49,11 @@ properties:
 5. Убедитесь, что в списке отображается необходимый сервер.
 
    ![](./dostup-k-revit-server-po-obektu-4.webp){width=870px height=786px scale=531px}
-6. Скачайте файл `RSN.ini`, нажав соответствующую кнопку.
-7. <comment id="r0bb9">Поместите скачанный файл в директорию</comment>:
+6. Скачайте файл `RSN.ini` для Revit 2024, нажав соответствующую кнопку.
+7. Поместите скачанный файл в директорию:
 
    ```
-   C:\ProgramData\Autodesk\Revit Server\Config
+   C:\ProgramData\Autodesk\Revit Server 2024\Config
    ```
 8. При наличии существующего файла `RSN.ini` подтвердите его замену.
 
