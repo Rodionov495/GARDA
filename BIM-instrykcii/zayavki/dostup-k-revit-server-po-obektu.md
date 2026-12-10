@@ -16,6 +16,10 @@ properties:
 В письме необходимо указать:
 
 - Наименование объекта и Revit Server, к которому требуется доступ.
+
+  <note type="lab">
+    Данную информацию можно взять по [ссылке](https://docs.google.com/spreadsheets/d/1n-PPzJMm74cCLdNs9O_m0pToJt1m0EGQEXECG9ncIZs/edit?usp=sharing)
+  </note>
 - Список сотрудников, которым необходимо предоставить доступ.
 
 ### Пример заявки
