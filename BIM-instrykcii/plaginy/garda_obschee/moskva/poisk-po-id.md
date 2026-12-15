@@ -16,7 +16,7 @@ aliases:
 
 Плагин расположен на вкладке «**GARDA_Общие**», в панели «**ID**»
 
-![](./poisk-po-id.jpeg){width=220px height=86px}
+![](./poisk-po-id.webp){width=109px height=60px scale=145px}
 
 ## Как пользоваться
 
