@@ -20,7 +20,7 @@ aliases:
 
 Плагин расположен на вкладке «**GARDA_ОБщие**», в панели «**Коллизии**»
 
-![](./poisk-kollizii-po-id.webp){width=100px height=95px scale=106px}
+![](./poisk-kollizii-po-id-4.webp){width=101px height=71px scale=142px}
 
 ## Как пользоваться
 
