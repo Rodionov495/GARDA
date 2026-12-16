@@ -13,7 +13,7 @@ aliases:
 
 ## Где находится
 
-Плагин расположен во вкладке GARDA_Общие
+Плагин расположен во вкладке GARDA_Общие, в панели «Оформление»
 
 ![](./menedzher-listov.webp){width=68px height=68px scale=91px}
 
