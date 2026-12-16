@@ -3,6 +3,14 @@ title: Новости
 order: 2
 ---
 
+16\.12.2026
+
+Опубликована новая инструкция «[Менеджер листов](https://app.gram.ax/github.com/MrPrinceska/Knowledge_Base/master/-/BIM-instrykcii/plaginy/garda_obschee/menedzher-listov)»
+
+Плагин помогает в работе с листами в проекте Revit и отправить их на печать в PDF и DWG.
+
+
+
 10\.12.2026
 
 Опубликованы новые инструкции: [«Общая справка по объектам BIM»](./cpravka-po-obektam-bim.md)
