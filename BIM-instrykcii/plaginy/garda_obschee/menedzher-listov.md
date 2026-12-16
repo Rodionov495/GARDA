@@ -1,10 +1,12 @@
 ---
 title: Менеджер листов
-order: 2
+order: 4.7
 properties:
   - id: CDhLD
     value:
       - Луцко Д.
+aliases:
+  - { path: BIM-instrykcii/plaginy/garda_obschee/moskva/menedzher-listov, moved: "2026-12-16T11:12:05Z" }
 ---
 
 Плагин помогает подготовить комплект чертежей к выпуску в Revit. В одном окне можно проверить состав альбома, изменить порядок листов, нумерацию, копировать, удалять листы и отправить их на печать в PDF и DWG.
