@@ -1,6 +1,10 @@
 ---
 title: Welcome
 order: 1
+properties:
+  - id: CDhLD
+    value:
+      - Балицкий И.
 ---
 
 ## 1\. Корпоративная почта
