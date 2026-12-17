@@ -11,7 +11,7 @@ properties:
 
 ### Где находится
 
-Плагин расположен на вкладке **GARDA_ВИС**, в панели **ЭОМ/СС/АК**.
+Плагин расположен на вкладке **Garda • ВИС**, в панели **ЭОМ/СС/АК**.
 
 ![](./pokrasit-posledovatelnosti-elementov-uzlov.webp){width=188px height=75px}
 
