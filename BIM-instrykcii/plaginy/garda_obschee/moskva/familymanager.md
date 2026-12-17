@@ -13,7 +13,7 @@ aliases:
 
 ## Где находится
 
-Плагин расположен на вкладке GARDA_Общие, панели Библиотека, кнопка Family Manager.
+Плагин расположен на вкладке **Garda • Общие**, панели Библиотека, кнопка Family Manager.
 
 ![](./familymanager-9.webp){width=152px height=191px scale=156px}
 
