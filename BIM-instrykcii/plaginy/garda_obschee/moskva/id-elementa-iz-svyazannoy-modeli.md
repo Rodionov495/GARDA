@@ -14,7 +14,7 @@ aliases:
 
 ## Где находится
 
-Плагин расположен на вкладке «**GARDA_Общие**», в панели «**ID**»
+Плагин расположен на вкладке «**Garda • Общие**», в панели «**ID**»
 
 ![](./id-elementa-iz-svyazannoy-modeli-2.webp){width=109px height=60px}
 
