@@ -41,7 +41,7 @@ order: 2
 
 20\.11.2026
 
-Опубликованы новые инструкции [«Воздуховоды и изоляция»](https://gramax.avilex.ru/Knowledge_Base/BIM-instrykcii/plaginy/garda_vis/ovik-vk/moskva/vozdukhovody-i-izolyaciya-6), [«Трубы и изоляция»](https://gramax.avilex.ru/Knowledge_Base/BIM-instrykcii/plaginy/garda_vis/ovik-vk/moskva/vozdukhovody-i-izolyaciya-2), [«Заполнение параметров»](https://gramax.avilex.ru/Knowledge_Base/BIM-instrykcii/plaginy/garda_vis/ovik-vk/moskva/zapolnenie-parametrov).
+Опубликованы новые инструкции [«Воздуховоды и изоляция»](./BIM-instrykcii/plaginy/garda_vis/ovik-vk/moskva/vozdukhovody-i-izolyaciya-6/_index.md), [«Трубы и изоляция»](./BIM-instrykcii/plaginy/garda_vis/ovik-vk/moskva/vozdukhovody-i-izolyaciya-2.md), [«Заполнение параметров»](./BIM-instrykcii/plaginy/garda_vis/ovik-vk/moskva/zapolnenie-parametrov/_index.md).
 
 Плагины позволяют заполнить параметры для сбора сводных спецификаций для разделов ОВ/ВК.
 
@@ -49,7 +49,7 @@ order: 2
 
 30\.10.2026
 
-Опубликована новая инструкция «[Очистить систему](https://app.gram.ax/github.com/Rodionov495/GARDA/master/-/BIM-instrykcii/plaginy/garda_obschee/ochistit-sistemu)»
+Опубликована новая инструкция «[Очистить систему](./BIM-instrykcii/plaginy/garda_obschee/ochistit-sistemu.md)»
 
 Плагин позволяет очищать систему за несколько секунд, освобождая десятки гигабайт свободного места, Revit начинает работать быстрее и стабильнее.
 
@@ -57,7 +57,7 @@ order: 2
 
 05\.10.2026
 
-Опубликована новая инструкция «[Раскрасить последовательности элементов узлов](https://gramax.avilex.ru/Knowledge_Base/BIM-instrykcii/plaginy/garda_vis/eom-ss/pokrasit-posledovatelnosti-elementov-uzlov)»
+Опубликована новая инструкция «[Раскрасить последовательности элементов узлов](./BIM-instrykcii/plaginy/garda_vis/eom-ss/pokrasit-posledovatelnosti-elementov-uzlov.md)»
 
 Плагин раскрашивает последовательности элементов узлов в цвета линий детализации, на основе которых созданы последовательности.
 
