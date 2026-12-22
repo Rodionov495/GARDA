@@ -1,12 +1,12 @@
 ---
 title: Регламент разработки семейств
-order: 1
+order: 5
 properties:
   - id: CDhLD
     value:
       - Родионов А.
 aliases:
-  - { path: BIM-standart/reglament-razrabotki-semeystv, moved: "2026-11-16T07:55:55Z" }
+  - { path: BIM-standart/moskva/reglament-razrabotki-semeystv, moved: "2026-12-22T10:06:42Z" }
 ---
 
 ## 1\. Версия Revit для разработки семейств

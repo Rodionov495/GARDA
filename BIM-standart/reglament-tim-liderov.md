@@ -1,9 +1,9 @@
 ---
 title: Регламент ТИМ Лидеров
-order: 0.5
+order: 3
 aliases:
   - { path: BIM-instrykcii/reglament-tim-liderov, moved: "2026-08-26T10:11:24Z" }
-  - { path: BIM-standart/reglament-tim-liderov, moved: "2026-11-16T07:55:56Z" }
+  - { path: BIM-standart/moskva/reglament-tim-liderov, moved: "2026-12-22T10:06:37Z" }
 properties:
   - id: CDhLD
     value:
@@ -37,6 +37,11 @@ properties:
 - консультирование сотрудников отдела по вопросам ТИМ;
 - оперативная помощь в работе с моделями;
 - поддержка при использовании плагинов и соблюдении стандартов.
+
+**Технический эксперт:**
+
+- Подключение к задачам для экспертного анализа;
+- Согласование итоговых решений по процессам.
 
 **Аналитика процессов:**
 
