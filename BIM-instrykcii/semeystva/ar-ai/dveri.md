@@ -5,6 +5,10 @@ aliases:
   - { path: dveri, moved: "2026-12-21T12:21:36Z" }
   - { path: BIM-instrykcii/semeystva/dveri, moved: "2026-12-21T12:22:03Z" }
   - { path: BIM-instrykcii/dveri, moved: "2026-12-21T12:22:10Z" }
+properties:
+  - id: CDhLD
+    value:
+      - Вакс Р.
 ---
 
 Семейство `Дверь_Однопольная_У_ОснСтена`
