@@ -5,7 +5,7 @@ order: 2
 
 16\.12.2026
 
-Опубликована новая инструкция «[Менеджер листов](https://app.gram.ax/github.com/MrPrinceska/Knowledge_Base/master/-/BIM-instrykcii/plaginy/garda_obschee/menedzher-listov)»
+Опубликована новая инструкция «[Менеджер листов](./BIM-instrykcii/plaginy/garda_obschee/menedzher-listov.md)»
 
 Плагин помогает в работе с листами в проекте Revit и их экспортом в PDF и DWG.
 
